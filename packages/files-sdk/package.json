@@ -454,7 +454,7 @@
     "convex": "^1.51.0",
     "disk": "^1.14.0",
     "dropbox": "^10.66.0",
-    "effect": "^4.0.2",
+    "effect": "^4.2.0",
     "esbuild": "^0.28.1",
     "fastify": "^5.12.5",
     "firebase-admin": "^14.5.1",
